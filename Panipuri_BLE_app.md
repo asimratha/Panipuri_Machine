@@ -1,6 +1,6 @@
-VERSION: 1.1.0
+VERSION: 1.2.0
 NOTES:
-Liquid Glass BLE Scanner UI, in-app APK self-update, and wireless Master + Slave firmware OTA.
-- Same-to-same `T-H-Monitore` Scanning Page with green neon pulse ripples, frosted glass bottom sheet, and auto-reconnect.
-- Automatic & manual App Update check with live notification bar progress and direct APK installer.
-- Wireless BLE Firmware Update for both Master ESP32 and connected Slave TFT ESP32s from GitHub `.bin` releases.
+OTA & In-App Self-Update test release (1.1.0 -> 1.2.0).
+- Supports automatic APK update check & install from GitHub `asimratha/Panipuri_Machine`.
+- Preserves Liquid Glass BLE Scanner UI, saved machine auto-reconnect, and Master/Slave BLE OTA streaming.
+- Built for `arm64-v8a` (< 25 MB) for direct GitHub Web Upload & fast phone downloads.
