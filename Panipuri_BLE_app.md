@@ -1,3 +1,3 @@
-VERSION: 2.0.0
+VERSION: 2.2.0
 NOTES:
-Centralized UI colors into semantic `lib/theme/color.dart`, removed theme switcher, and fixed radar glow alpha (1.9.0 -> 2.0.0).
+Version bump release (2.1.0 -> 2.2.0).
