@@ -1,3 +1,3 @@
-VERSION: 2.6.0
+VERSION: 3.0.0
 NOTES:
-Version bump release (2.5.0 -> 2.6.0).
+- Version bump release (2.9.0 -> 3.0.0).

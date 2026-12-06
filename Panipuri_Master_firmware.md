@@ -1,3 +1,3 @@
-VERSION: V3.6.0
+VERSION: V4.0.0
 NOTES:
-Version bump release (V3.5.0 -> V3.6.0).
+- Version bump release (V3.9.0 -> V4.0.0).
