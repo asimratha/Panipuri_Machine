@@ -1,3 +1,4 @@
-VERSION: V4.0.0
+VERSION: V4.1.0
 NOTES:
-- Version bump release (V3.9.0 -> V4.0.0).
+- Removed redundant otaMode enum, write-only slaveOtaStatus, and duplicate setup() parse call.
+- Preserves unified 14B 0xA5 + legacy FW 3.6.0 telemetry, direct BLE OTA, & legacy compatibility.
