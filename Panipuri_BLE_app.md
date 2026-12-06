@@ -1,4 +1,4 @@
-VERSION: 3.2.0
+VERSION: 3.3.0
 NOTES:
-- Added automatic phone-to-Master local time sync (`setTime:YYYY,MM,DD,HH,MN,SS`) after BLE connect & status sync.
-- Preserves boot MAC sync, Direct Slave BLE OTA, Retry BLE timeout UI, and GitHub APK auto-updater.
+- Added GitHub .md multi-machine license & subscription gate before Master controls.
+- Syncs phone/GitHub HTTP server time + checksum-signed subscription dates cleanly to Master.
