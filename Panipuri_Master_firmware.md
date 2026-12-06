@@ -1,4 +1,4 @@
-VERSION: V4.1.0
+VERSION: V4.2.0
 NOTES:
-- Removed redundant otaMode enum, write-only slaveOtaStatus, and duplicate setup() parse call.
-- Preserves unified 14B 0xA5 + legacy FW 3.6.0 telemetry, direct BLE OTA, & legacy compatibility.
+- Added [P-35] automatic phone-to-Master DS1307 RTC time sync (`setTime:YYYY,MM,DD,HH,MN,SS`) with soft-clock fallback.
+- Added wireMutex I2C bus protection and valid-RTC (>= 2024) guard to prevent false daily resets on 0,0.

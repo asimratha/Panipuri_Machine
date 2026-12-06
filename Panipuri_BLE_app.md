@@ -1,4 +1,4 @@
-VERSION: 3.1.0
+VERSION: 3.2.0
 NOTES:
-- Removed dead code (requestFwVersion, unused theme/helper symbols, stale permission & text).
-- Cleaned stale build artifacts & synced with V4.1.0 firmware release bundle.
+- Added automatic phone-to-Master local time sync (`setTime:YYYY,MM,DD,HH,MN,SS`) after BLE connect & status sync.
+- Preserves boot MAC sync, Direct Slave BLE OTA, Retry BLE timeout UI, and GitHub APK auto-updater.

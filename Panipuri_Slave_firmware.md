@@ -1,4 +1,3 @@
-VERSION: V4.1.0
+VERSION: V4.2.0
 NOTES:
-- Removed dead slaveOtaFailed, OTA_MASTER_START branch, and unused deviceId string.
-- Preserves gotMAC boot sync, 14B 0xA5 MAC telemetry, wrap-safe [P-32] BLE OTA, & all FSMs.
+- Version bump release (V4.1.0 -> V4.2.0) synchronized with Master V4.2.0 & App 3.2.0+23.
