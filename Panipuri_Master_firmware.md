@@ -1,4 +1,4 @@
-VERSION: V4.3.0
+VERSION: V4.4.0
 NOTES:
-- Added [P-36] SPIFFS subscription & MAC license enforcement (setLicense, iot1 lock, & anti-rollback maxEpoch).
-- Extended getStatus JSON with mMac, licSt, subDate, subDays, and live RTC remDays countdown.
+- Added rtcOk/softClk telemetry, RAM-only enableSoftTime session lock, & strict DS1307 0,0 protection.
+- Fixed runtime midnight (00:00) day-change IoT:0 reset & eliminated 1-minute SPIFFS flash wear via lastYmd.

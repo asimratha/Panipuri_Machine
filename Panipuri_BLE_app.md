@@ -1,4 +1,4 @@
-VERSION: 3.3.0
+VERSION: 3.4.0
 NOTES:
-- Added GitHub .md multi-machine license & subscription gate before Master controls.
-- Syncs phone/GitHub HTTP server time + checksum-signed subscription dates cleanly to Master.
+- Live GitHub Contents API primary license check (bypasses CDN delay on Status ON/OFF) + resume re-verification.
+- Added strict RTC 0,0 Change Battery prompt & session-only Continue Without RTC (auto-locks on next power cycle).
