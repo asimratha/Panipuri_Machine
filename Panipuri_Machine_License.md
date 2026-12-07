@@ -7,11 +7,11 @@ Remaining Day : 5
 Mac Id : XX:XX:XX:XX:XX:XX
 Customer Name : Customer Name
 Status : OFF
-Subscription Date : 07.12.2026
+Subscription Date : 00.00.0000
 Remaining Day : 0
 ................................................
 Mac Id : XX:XX:XX:XX:XX:XX
 Customer Name : Customer Name
 Status : OFF
-Subscription Date : 07.12.2026
+Subscription Date : 00.00.0000
 Remaining Day : 0
