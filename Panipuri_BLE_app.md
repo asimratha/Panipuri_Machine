@@ -1,3 +1,3 @@
-VERSION: 4.1.0
+VERSION: 4.2.0
 NOTES:
-- App update: simplified nozzle sensor status card (OK / E01).
+- App update: added confirmed full-machine Restart control and refreshed scanner design.

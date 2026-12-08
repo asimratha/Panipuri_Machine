@@ -1,3 +1,3 @@
-VERSION: V5.1.0
+VERSION: V5.2.0
 NOTES:
-- Master update: simplified sensor status sync.
+- Master update: added 2-phase confirmed restart across connected nozzles.
