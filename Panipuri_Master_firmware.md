@@ -1,4 +1,3 @@
-VERSION: V4.4.0
+VERSION: V4.5.0
 NOTES:
-- Added rtcOk/softClk telemetry, RAM-only enableSoftTime session lock, & strict DS1307 0,0 protection.
-- Fixed runtime midnight (00:00) day-change IoT:0 reset & eliminated 1-minute SPIFFS flash wear via lastYmd.
+- Version bump release (V4.4.0 -> V4.5.0) synchronized with App 3.5.0+26 & Slave V4.5.0.

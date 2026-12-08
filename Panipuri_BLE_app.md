@@ -1,4 +1,4 @@
-VERSION: 3.4.0
+VERSION: 3.5.0
 NOTES:
-- Live GitHub Contents API primary license check (bypasses CDN delay on Status ON/OFF) + resume re-verification.
-- Added strict RTC 0,0 Change Battery prompt & session-only Continue Without RTC (auto-locks on next power cycle).
+- Zero-cache Git Smart HTTP Commit-SHA fetch for Panipuri_Machine_License.md & OTA manifests (instant 1st-try updates).
+- Added cold-start & resume license registry check with live status chip and per-device badges on Scan screen.
