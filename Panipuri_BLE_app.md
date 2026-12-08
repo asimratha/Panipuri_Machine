@@ -1,3 +1,3 @@
-VERSION: 4.3.0
+VERSION: 4.5.0
 NOTES:
-- App update: added real-time per-nozzle dispense progress bars in Sensor status card.
+- Version bump release (4.4.0 -> 4.5.0).

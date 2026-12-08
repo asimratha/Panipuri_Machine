@@ -1,3 +1,3 @@
-VERSION: V5.3.0
+VERSION: V5.5.0
 NOTES:
-- Master update: live active-connection nozzle progress forwarding.
+- Version bump release (V5.4.0 -> V5.5.0).
