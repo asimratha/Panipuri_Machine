@@ -1,3 +1,3 @@
-VERSION: V4.7.0
+VERSION: V4.9.0
 NOTES:
-- Master update: improved reliability and system stability.
+- Version bump release (V4.8.0 -> V4.9.0).

@@ -1,3 +1,3 @@
-VERSION: V4.7.0
+VERSION: V4.9.0
 NOTES:
-- Slave update: improved dispensing sync and stability.
+- Version bump release (V4.8.0 -> V4.9.0).
