@@ -1,3 +1,3 @@
-VERSION: V4.9.0
+VERSION: V5.0.0
 NOTES:
-- Version bump release (V4.8.0 -> V4.9.0).
+- Slave update: live sensor health monitoring and safety protection.

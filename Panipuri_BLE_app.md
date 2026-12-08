@@ -1,3 +1,3 @@
-VERSION: 3.9.0
+VERSION: 4.0.0
 NOTES:
-- Version bump release (3.8.0 -> 3.9.0).
+- App update: live nozzle sensor status display and support diagnostics.
