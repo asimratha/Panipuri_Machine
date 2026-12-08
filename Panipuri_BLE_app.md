@@ -1,3 +1,3 @@
-VERSION: 4.0.0
+VERSION: 4.1.0
 NOTES:
-- App update: live nozzle sensor status display and support diagnostics.
+- App update: simplified nozzle sensor status card (OK / E01).

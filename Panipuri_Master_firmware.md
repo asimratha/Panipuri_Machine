@@ -1,3 +1,3 @@
-VERSION: V5.0.0
+VERSION: V5.1.0
 NOTES:
-- Master update: live nozzle sensor telemetry forwarding.
+- Master update: simplified sensor status sync.
