@@ -1,3 +1,3 @@
-VERSION: V5.5.0
+VERSION: V5.6.0
 NOTES:
-- Version bump release (V5.4.0 -> V5.5.0).
+- Version bump release (V5.5.0 -> V5.6.0).
