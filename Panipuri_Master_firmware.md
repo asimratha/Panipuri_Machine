@@ -1,3 +1,3 @@
-VERSION: V5.2.0
+VERSION: V5.3.0
 NOTES:
-- Master update: added 2-phase confirmed restart across connected nozzles.
+- Master update: live active-connection nozzle progress forwarding.

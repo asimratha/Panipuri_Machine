@@ -1,3 +1,3 @@
-VERSION: V5.2.0
+VERSION: V5.3.0
 NOTES:
-- Slave update: added confirmed coordinated restart handshake.
+- Slave update: live active-connection dispensing percentage telemetry.
