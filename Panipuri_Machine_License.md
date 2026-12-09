@@ -1,6 +1,6 @@
 Mac Id : B4:BF:E9:FA:81:D6
 Customer Name : Deepak Kumar Das
-Status : ON
+Status : OFF
 Subscription Date : 08.12.2026
 Remaining Day : 20
 ................................................
