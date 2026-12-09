@@ -1,3 +1,3 @@
-VERSION: V5.8.0
+VERSION: V5.9.0
 NOTES:
-- Version bump release (V5.7.0 -> V5.8.0).
+- Master update: relays on-change BLE-gated live Mixing/AP states ("AP:a1,a2,a3" & getStatus "ap") strictly while connected and shuts off when disconnected.

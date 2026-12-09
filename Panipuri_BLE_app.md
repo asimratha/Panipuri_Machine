@@ -1,3 +1,3 @@
-VERSION: 5.3.0
+VERSION: 5.5.0
 NOTES:
-- Version bump release (5.2.0+43 -> 5.3.0+44).
+- Upgraded Master & Nozzle cards with top dome arc badges (Master live Bluetooth icon + per-nozzle spinning fan driven by live ESP Mixing/AP state).
