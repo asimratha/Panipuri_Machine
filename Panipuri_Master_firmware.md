@@ -1,3 +1,3 @@
-VERSION: V5.6.0
+VERSION: V5.8.0
 NOTES:
-- Master update: 3 boot beeps, crisp single confirmation beep on valid BLE commands, and strict silent OTA safety.
+- Version bump release (V5.7.0 -> V5.8.0).

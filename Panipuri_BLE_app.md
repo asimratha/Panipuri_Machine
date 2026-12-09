@@ -1,3 +1,3 @@
-VERSION: 4.7.0
+VERSION: 5.3.0
 NOTES:
-- App update: single-page layout with quick Sync and Disconnect icons, live status, and simplified 4-color theme.
+- Version bump release (5.2.0+43 -> 5.3.0+44).
