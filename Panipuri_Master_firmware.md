@@ -1,3 +1,3 @@
-VERSION: V6.1.0
+VERSION: V6.2.0
 NOTES:
-- Version bump release (V6.0.0 -> V6.1.0).
+- Master update: supports targeted PREPARE_SLAVE_BLE_OTA:<mask> bitmask so only selected or pending Nozzle(s) enter BLE OTA mode cleanly.

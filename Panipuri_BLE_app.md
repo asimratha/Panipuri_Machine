@@ -1,3 +1,3 @@
-VERSION: 5.8.0
+VERSION: 5.9.0
 NOTES:
-- Version bump release (5.7.0 -> 5.8.0).
+- Added single smart Nozzles-first Update button (per-nozzle pending detection), selective Reflash popup (disabling pending/offline targets), and download-first targeted OTA with auto-retry.
