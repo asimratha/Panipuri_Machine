@@ -1,3 +1,3 @@
-VERSION: V5.9.0
+VERSION: V6.0.0
 NOTES:
-- Slave update: streams BLE-gated live Air Pump / Mixing state in telemetry bit 3 for real-time Nozzle card fan animation (auto-disabled when BLE disconnects).
+- Version bump release (V5.9.0 -> V6.0.0).
