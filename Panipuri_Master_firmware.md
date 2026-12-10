@@ -1,3 +1,3 @@
-VERSION: V5.9.0
+VERSION: V6.0.0
 NOTES:
-- Master update: relays on-change BLE-gated live Mixing/AP states ("AP:a1,a2,a3" & getStatus "ap") strictly while connected and shuts off when disconnected.
+- Master update: relays BLE-gated live Water Low ("wl" in getStatus JSON & on-change "WL:w1,w2,w3") strictly while connected and resets offline/disconnected state.
