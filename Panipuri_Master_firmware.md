@@ -1,3 +1,3 @@
-VERSION: V6.2.0
+VERSION: V6.3.0
 NOTES:
-- Master update: supports targeted PREPARE_SLAVE_BLE_OTA:<mask> bitmask so only selected or pending Nozzle(s) enter BLE OTA mode cleanly.
+- Master update: eliminates false Clock Battery Dead (0,0) alerts when a Slave is unplugged (`Wire.setTimeOut(15)`, 150ms RTC lock + dual read) and streams BLE-gated Cleaning Mode drain state (`CD:` / `cd` JSON).
