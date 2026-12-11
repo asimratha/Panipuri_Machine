@@ -1,8 +1,8 @@
 Mac Id : B4:BF:E9:FA:81:D6
-Customer Name : Deepak Kumar Das
+Customer Name : Deepak Nayak
 Status : ON
 Subscription Date : 01.12.2026
-Remaining Day : 13
+Remaining Day : 14
 ................................................
 Mac Id : XX:XX:XX:XX:XX:XX
 Customer Name : Customer Name
