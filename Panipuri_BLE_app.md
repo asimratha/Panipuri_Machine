@@ -1,3 +1,3 @@
-VERSION: 6.1.0
+VERSION: 6.3.0
 NOTES:
-- Replaced thin Nozzle progress bars with matching dark capsule pills (`0-100%`, `E01`, blinking `Remove Hand`), added `[Icon] RESTART` text & `80%` card titles with adjacent status ticks and clear dome spacing, and added solid steady Blue water-drop alerts during Cleaning Mode draining.
+- Version bump release (6.2.0 -> 6.3.0) with 4-card UI polish: compact 144-152dp MASTER & NOZZLE strip eliminating center whitespace, 8.5px dome-to-title gap, larger bold card titles/versions/MACs/Sensor text, matching 24dp bottom capsule pills, and zero-scroll 100% viewport fit.
