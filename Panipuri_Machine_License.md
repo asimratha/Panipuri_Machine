@@ -5,7 +5,7 @@ Subscription Date : 16.12.2026
 Remaining Day : 30
 ................................................
 Mac Id : 08:D1:F9:99:9E:1E
-Mac Id : D8:BC:38:E4:B3:xx
+Mac Id : D8:BC:38:E4:B3:1E
 Machine Quantity : 2
 Customer Name : Asim Kumar Ratha
 Status : ON
