@@ -5,10 +5,12 @@ Subscription Date : 16.12.2026
 Remaining Day : 30
 ................................................
 Mac Id : 08:D1:F9:99:9E:1E
-Customer Name : ASIM
+Mac Id : xx:xx:xx:xx:xx:xx
+Machine Quantity : 2
+Customer Name : Asim Kumar Ratha
 Status : ON
 Subscription Date : 16.12.2026
-Remaining Day : 30
+Remaining Day : 0
 ................................................
 Mac Id : XX:XX:XX:XX:XX:XX
 Customer Name : Customer Name
