@@ -10,7 +10,7 @@ Machine Quantity : 2
 Customer Name : Asim Kumar Ratha
 Status : ON
 Subscription Date : 16.12.2026
-Remaining Day : 0
+Remaining Day : 30
 ................................................
 Mac Id : XX:XX:XX:XX:XX:XX
 Customer Name : Customer Name
