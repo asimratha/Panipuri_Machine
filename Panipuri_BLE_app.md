@@ -1,3 +1,3 @@
-VERSION: 6.7.0
+VERSION: 7.0.0
 NOTES:
-- Version bump release (6.6.0 -> 6.7.0).
+- Version bump release (6.9.0 -> 7.0.0).
