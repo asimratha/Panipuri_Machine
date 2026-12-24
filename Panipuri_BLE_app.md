@@ -1,3 +1,3 @@
-VERSION: 7.1.0
+VERSION: 7.2.0
 NOTES:
-- Simplified Change Clock Battery (0,0) popup: moved Disconnect to a top-right X close button and arranged strictly 3 buttons (Share, Sync, Continue) cleanly on a single bottom row.
+- Added confirmation alert popups on Auto / Manual Trigger and Dispensing / Cleaning Mode switches (matching Restart confirmation style) while keeping Machine Start / Stop instant.
