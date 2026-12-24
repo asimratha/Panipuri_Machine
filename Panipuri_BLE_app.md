@@ -1,3 +1,3 @@
-VERSION: 7.2.0
+VERSION: 7.3.0
 NOTES:
-- Added confirmation alert popups on Auto / Manual Trigger and Dispensing / Cleaning Mode switches (matching Restart confirmation style) while keeping Machine Start / Stop instant.
+- Serialized BLE GATT writes with automatic 201 busy retry, friendly user error messages, silent background syncs, and clean scanner error dismissal.
